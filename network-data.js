@@ -39,6 +39,7 @@ var NETWORK_DATA = {
     // === PROJECT ENTITIES (large collaborations) ===
     { id: "proj_mansci", name: "ManSci Reproducibility Collaboration", url: "https://doi.org/10.1287/mnsc.2023.03556", affiliation: "Management Science, 2024", group: "project", shape: "diamond" },
     { id: "proj_pnas", name: "PNAS Crowd-Sourced Experiment", url: "https://www.pnas.org/doi/10.1073/pnas.2215572120", affiliation: "PNAS, 2023", group: "project", shape: "diamond" },
+    { id: "proj_nhb", name: "NHB Carbon Pricing Crowd-Sourced Collaboration", url: "https://doi.org/10.1038/s41562-026-02629-8", affiliation: "Nature Human Behaviour, 2026", group: "project", shape: "diamond" },
 
     // === SECOND-DEGREE: Cortes-Corrales's coauthors ===
     { id: "polanski", name: "Arnold Polanski", url: "", affiliation: "", group: "second" },
@@ -187,6 +188,7 @@ var NETWORK_DATA = {
     // === PAUL → PROJECT ENTITIES ===
     { source: "paul", target: "proj_mansci" },
     { source: "paul", target: "proj_pnas" },
+    { source: "paul", target: "proj_nhb" },
 
     // === DIRECT-DIRECT connections (coauthors who also coauthor with each other) ===
     { source: "nieken", target: "strohlein" },
